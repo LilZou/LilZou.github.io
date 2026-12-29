@@ -16,5 +16,6 @@ for seite in Q.glob('*.html'):
                      ('href="favicon.svg"', f'href="{daten("favicon.svg", "image/svg+xml")}"')):
         assert t.count(alt) == 1, (seite.name, alt)
         t = t.replace(alt, neu)
+    t = t.replace('<script src="zurueck.js"></script>', f'<script>\n{(Q / "zurueck.js").read_text()}</script>')
     (Z / seite.name).write_text(t)
 shutil.copy(Q / 'schrift/Comfortaa-Lizenz.txt', Z / 'Comfortaa-Lizenz.txt')
