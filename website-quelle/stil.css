@@ -34,8 +34,9 @@ a:hover { text-decoration-thickness: 4px; }
 .text p + p { margin-top: 12px; }
 .gross { font-size: 1.6rem; }
 .tipp { font-weight: 600; min-height: 1.55em; }
-.biss { display: none; }
-[data-bisse="1"] .biss1, [data-bisse="2"] :is(.biss1, .biss2), [data-bisse="3"] .biss { display: inline; }
+/* Jeder Zustand des Muffins hat eine eigene, feste Maske: Safari zeichnet eine Maske nicht neu, wenn sich nur ihr Inhalt ändert */
+.stand { display: none; }
+.elefant:not([data-bisse]) .stand0, [data-bisse="0"] .stand0, [data-bisse="1"] .stand1, [data-bisse="2"] .stand2, [data-bisse="3"] .stand3 { display: inline; }
 @media (prefers-reduced-motion: no-preference) {
   .mund { transform-box: fill-box; transform-origin: center; }
   .kaut .mund { animation: kauen .27s ease-in-out 4 alternate; }
