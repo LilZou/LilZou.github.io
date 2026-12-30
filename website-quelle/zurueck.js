@@ -1,7 +1,7 @@
 /* Kam man aus einer der Apps, führt der Link oben dorthin zurück, sonst zur Startseite.
    Es wird nichts gespeichert: Die App steht in der Herkunft des Aufrufs oder hinter dem # in der Adresse. */
 {
-  const APPS = { 'mateematisch': 'MaTeeMaTisch', 'feldlinien-zeichnen': 'Feldlinien zeichnen', 'sitzplaetze-losen': 'Sitzplätze losen', 'qr-code': 'QR-Code erstellen' };
+  const APPS = { 'mateematisch': 'MaTeeMaTisch', 'feldlinien-zeichnen': 'Feldlinien zeichnen', 'sitzplaetze-losen': 'Sitzplätze losen', 'qr-code': 'QR-Code erstellen', 'dastrudraw': 'DaStruDraw' };
   let her = null; try { her = new URL(document.referrer); } catch {}
   const direkt = her && her.origin === location.origin ? her.pathname.split('/')[1] : '', app = Object.hasOwn(APPS, direkt) ? direkt : location.hash.slice(1);
   if (Object.hasOwn(APPS, app)) {
