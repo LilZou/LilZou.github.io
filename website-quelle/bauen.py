@@ -18,14 +18,14 @@ NEU = json.loads((Q / 'neuigkeiten.json').read_text())
 assert [n['datum'] for n in NEU] == sorted((n['datum'] for n in NEU), reverse=True), 'neuigkeiten.json: neueste zuerst'
 def aufkleber(m):
     n = next((n for n in NEU if n['app'] == m[1] and n.get('aufkleber')), None)
-    return f'<p class="neu" data-ab="{n["datum"]}"><b>Neu</b> <a href="neu.html">{escape(n["titel"])}</a></p>' if n else ''
+    return f'<p class="neu" data-ab="{n["datum"]}"><a href="neu.html" title="Was ist neu?">Neu</a> {escape(n["titel"])}</p>' if n else ''
 def neuigkeiten(_):
     t = ''
     for datum, gruppe in itertools.groupby(NEU, lambda n: n['datum']):
         t += f'<section class="tag"><h2><time datetime="{datum}">{tag(datum)}</time></h2>\n'
         for n in gruppe:
-            wohin = 'Zur Anleitung' if n['link'].startswith('anleitung') else 'Ausprobieren'
-            t += f'<article class="{n["fach"]}"><p class="app">{escape(n["name"])}</p><h3>{escape(n["titel"])}</h3><p>{escape(n["text"])} <a href="{n["link"]}">{wohin}</a></p></article>\n'
+            wohin = 'Zur Anleitung' if n['link'].startswith('anleitung') else 'Zur Startseite'
+            t += f'<article class="{n["fach"]}"><p class="programm">{escape(n["name"])}</p><h3>{escape(n["titel"])}</h3><p>{escape(n["text"])} <a href="{n["link"]}">{wohin}</a></p></article>\n'
         t += '</section>\n'
     return t
 def bild(m):

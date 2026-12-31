@@ -54,18 +54,15 @@ a:hover { text-decoration-thickness: 4px; }
 /* Schulhefte */
 .hefte { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
 .heft { padding: 40px 20px 72px 44px; border-radius: 4px 14px 14px 4px; background: linear-gradient(90deg, rgb(0 0 0 / .2) 22px, transparent 22px) var(--fach); }
-.mathe { --fach: var(--mathe); } .physik { --fach: var(--physik); } .informatik { --fach: var(--informatik); }
+.mathe { --fach: var(--mathe); } .physik { --fach: var(--physik); --knopf: #b4520f; } .informatik { --fach: var(--informatik); } .lehrer { --fach: var(--tinte); }
 .etikett { height: 100%; padding: 20px; background: #fff; border-radius: 3px; }
 .heft h2 { font-size: 1.75rem; padding-bottom: 8px; margin-bottom: 16px; border-bottom: 3px solid var(--fach); }
 h3 { font-size: 1.1rem; }
 .etikett p { margin-top: 4px; font-size: 1rem; }
-.etikett p + h3 { margin-top: 20px; }
 .geplant { display: inline-block; padding: 0 8px; border: 2px dashed currentColor; border-radius: 4px; font-size: .875rem; font-weight: 600; }
 
-.lehrkraefte { margin-block: 72px; padding: 4px 0; max-width: 42em; }
-.lehrkraefte h2 { font-size: 1.6rem; margin-bottom: 8px; }
-.lehrkraefte p + p { margin-top: 12px; }
-.lehrkraefte a { font-weight: 700; }
+.lehrkraefte { margin-block: 72px; }
+.lehrkraefte h2 { font-size: 1.6rem; margin-bottom: 16px; }
 footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding-block: 24px; background: #fff; border-top: 3px solid var(--tinte); }
 footer nav { display: flex; gap: 24px; }
 
@@ -80,13 +77,21 @@ mark { background: #ffe08a; color: inherit; padding: 0 4px; }
 .neuzeile { margin-bottom: 16px; }
 .neuzeile a { font-weight: 700; margin-right: 8px; }
 .neuzeile a, .neuzeile span { background: #fff; }
-.neu { display: flex; align-items: baseline; gap: 10px; }
+/* „Neu“ steht als Zettel am Anfang der Zeile und wird vom Text umflossen */
 .neu[hidden] { display: none; }
-.neu b { flex: none; padding: 1px 10px; background: #f6d36b; border-radius: 3px; font: 700 .95rem/1.5 Comfortaa, "Trebuchet MS", sans-serif; transform: rotate(-4deg); }
-.lehrkraefte .neu { margin-block: 6px 0; }
+.neu a { display: inline-block; margin-right: 4px; padding: 0 9px; background: #f6d36b; border-radius: 3px; font: 700 .9rem/1.6 Comfortaa, "Trebuchet MS", sans-serif; text-decoration: none; transform: rotate(-4deg); }
+.neu a:hover { background: var(--tinte); color: #fff; }
+
+/* Eine Anwendung ist ein Block: Name, Erklärung, Neuigkeit und Links gehören sichtbar zusammen */
+.etikett .app + .app { margin-top: 18px; padding-top: 16px; border-top: 2px dotted #a9bccd; }
+.app .neu, .etikett .app .neu { margin-top: 8px; }
+.app .links { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-top: 8px; font-weight: 600; }
+.karten { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.karten .app { padding: 18px 22px 20px; background: #fff; border: 1px solid #b9c8d6; border-top: 8px solid var(--tinte); border-radius: 4px; }
+.karten .app p { margin-top: 4px; }
 .tag article { margin-top: 14px; padding-left: 16px; border-left: 6px solid var(--fach, var(--tinte)); }
 .seite .tag h2 { margin-top: 36px; }
-.tag .app { font-weight: 600; }
+.tag .programm { font-weight: 600; }
 .seite .tag p + p, .tag h3 + p { margin-top: 2px; }
 
 /* Anleitung: aufgeschlagenes Heft, der Umschlag in der Farbe des Fachs schaut ringsum heraus */
@@ -104,7 +109,7 @@ mark { background: #ffe08a; color: inherit; padding: 0 4px; }
 .blatt h2 { font-size: 1.4rem; margin: 30px 0 8px; }
 .blatt h2:first-child { margin-top: 0; }
 .blatt .gross { font-size: 1.3rem; margin-block: 4px 14px; }
-.blatt p + p { margin-top: 12px; }
+.blatt p + p, .blatt ul + p, .blatt ol + p, .blatt table + p { margin-top: 12px; }
 .blatt ol, .blatt ul { margin: 0; padding-left: 1.3em; }
 .blatt li + li { margin-top: 8px; }
 .blatt figure { margin: 18px 0; padding: 14px; background: #fff; border: 1px solid #b9c8d6; }
@@ -115,8 +120,12 @@ mark { background: #ffe08a; color: inherit; padding: 0 4px; }
 kbd { padding: 1px 6px; background: #fff; border: 1px solid #8fa3b5; border-radius: 4px; font: 600 .95em Consolas, "DejaVu Sans Mono", monospace; white-space: nowrap; }
 .fest { white-space: nowrap; }
 .merke { padding: 12px 14px; background: #fdf1c9; }
-.knopf { display: inline-block; margin-top: 6px; padding: 10px 20px; background: var(--fach); color: #fff; border-radius: 8px; font-weight: 700; text-decoration: none; }
-.knopf:hover { background: var(--tinte); }
+.knopf { display: inline-block; margin-top: 6px; padding: 10px 20px; background: var(--knopf, var(--fach)); color: #fff; border-radius: 8px; font-weight: 700; text-decoration: none; }
+.knopf:hover { background: #3b4f75; }
+.paar { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.paar figure { margin: 8px 0; }
+.schmal-bild { max-width: 300px; }
+.blatt figure.schmal-bild { margin-inline: auto; }
 @media (max-width: 860px) {
   .anleitung { padding-inline: 10px; }
   .doppelseite { grid-template-columns: minmax(0, 1fr); border-width: 7px; }
@@ -140,6 +149,7 @@ kbd { padding: 1px 6px; background: #fff; border: 1px solid #8fa3b5; border-radi
 }
 
 @media (max-width: 860px) {
+  .karten { grid-template-columns: 1fr; gap: 20px; }
   .hefte { grid-template-columns: 1fr; grid-auto-rows: 1fr; } /* untereinander, trotzdem alle gleich hoch */
   .heft { padding-bottom: 40px; }
 }
