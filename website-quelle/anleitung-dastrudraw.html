@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DaStruDraw: Anleitung mit Beispielen – MaPhInf</title>
+<meta name="description" content="So entstehen mit DaStruDraw Bilder von Listen, Stapeln, Schlangen, Bäumen und Graphen für Arbeitsblätter.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body class="tisch">
+<main class="anleitung informatik">
+<a class="zurueck" href="index.html">Zurück zur Startseite</a>
+
+<section class="doppelseite">
+  <div class="blatt">
+    <h1>DaStruDraw</h1>
+    <p class="gross">Datenstrukturen eintippen statt zeichnen.</p>
+    <p>Du gibst die Daten ein, DaStruDraw zeichnet daraus die Liste, den Baum oder den Graphen. Das fertige Bild kopierst du in dein Arbeitsblatt.</p>
+    <p><a class="knopf" href="https://maphinf.de/dastrudraw/">DaStruDraw öffnen</a></p>
+    <h2>In drei Schritten zum Bild</h2>
+    <ol>
+      <li>Klicke oben auf <b>Vorlage …</b> und wähle zum Beispiel <b>Liste</b>.</li>
+      <li>Tippe die Daten ein. Die Vorschau zeichnet sofort mit. Dann <b>In die Zeichnung einfügen</b>.</li>
+      <li>Klicke auf <b>Bild kopieren</b> und füge es in Word mit <span class="fest"><kbd>Strg</kbd> + <kbd>V</kbd></span> ein.</li>
+    </ol>
+    <h2>Schneller eintippen</h2>
+    <p>Schreibe mehrere Werte mit Komma und Leerzeichen in ein Feld, etwa <kbd>8, 3, 10, 1</kbd>. Sie verteilen sich von selbst. Mit <kbd>Enter</kbd> springst du ins nächste Feld.</p>
+  </div>
+  <div class="blatt">
+    <figure><!--bild:dastrudraw-vorlagen.webp Das Vorlagen-Fenster: links die Eingaben für eine verkettete Liste, rechts die Vorschau--><figcaption>Links eingeben, rechts gleich sehen, was herauskommt.</figcaption></figure>
+    <h2>Sechs Vorlagen</h2>
+    <p>Array, Liste, Stapel, Schlange, Baum und Graph. Alles bleibt danach veränderbar: verschieben, färben, umbenennen, löschen.</p>
+  </div>
+</section>
+
+<section class="doppelseite">
+  <div class="blatt">
+    <h2>In eine Liste einfügen</h2>
+    <p>Wähle bei der Liste <b>Einfügen</b>, dazu den neuen Wert und die Stelle. Die Nummern zeigen die richtige Reihenfolge, der alte Zeiger ist durchgestrichen.</p>
+    <figure><!--bild:dastrudraw-liste-einfuegen.svg Bea wird zwischen Anna und Ben eingefügt: erstens neuer Knoten, zweitens dessen Zeiger auf Ben, drittens Annas Zeiger auf den neuen Knoten--><figcaption>„Bea“ kommt an Stelle 2.</figcaption></figure>
+    <p>Das klappt auch am Anfang und am Ende der Liste.</p>
+  </div>
+  <div class="blatt">
+    <h2>Aus einer Liste löschen</h2>
+    <p>Bei <b>Löschen</b> gibst du nur an, welcher Knoten wegfällt. Er wird gestrichelt, und der neue Zeiger führt an ihm vorbei.</p>
+    <figure><!--bild:dastrudraw-liste-loeschen.svg Ben wird gelöscht: Der Zeiger von Anna führt über Ben hinweg direkt zu Cem--><figcaption>Der zweite Knoten wird gelöscht.</figcaption></figure>
+    <p class="merke"><b>Idee für den Unterricht:</b> Entferne die Nummern aus dem fertigen Bild und lass die Klasse die Reihenfolge selbst finden.</p>
+  </div>
+</section>
+
+<section class="doppelseite">
+  <div class="blatt">
+    <h2>Graphen schreiben</h2>
+    <p>Die Kanten tippst du als Text ein, DaStruDraw ordnet die Knoten so an, dass sich möglichst wenig kreuzt.</p>
+    <table>
+      <tr><td><kbd>A-B</kbd></td><td>verbindet A und B</td></tr>
+      <tr><td><kbd>A-B 3</kbd></td><td>dazu das Gewicht 3</td></tr>
+      <tr><td><kbd>A-&gt;B</kbd></td><td>Pfeil von A nach B</td></tr>
+    </table>
+    <figure><!--bild:dastrudraw-graph.svg Graph mit den Knoten A bis E und Gewichten an den Kanten--><figcaption>Eingegeben: A-B 3, B-C 2, B-&gt;D 1, C-E 4, <span class="fest">D-E 1</span></figcaption></figure>
+  </div>
+  <div class="blatt">
+    <h2>Suchbäume wachsen lassen</h2>
+    <p>Gib die Werte in der Reihenfolge ein, in der sie eingefügt werden sollen. DaStruDraw sortiert sie richtig ein, Zahlen nach Größe und Wörter nach dem Alphabet.</p>
+    <figure><!--bild:dastrudraw-baum.svg Suchbaum mit der Wurzel 8, darunter 3 und 10, darunter 1, 6 und 14--><figcaption>Eingegeben: 8, 3, 10, 1, 6, 14. Die Höhen lassen sich ein- und ausblenden.</figcaption></figure>
+    <p>Soll es kein Suchbaum sein, bestimmst du selbst, was wo steht.</p>
+  </div>
+</section>
+
+<section class="doppelseite">
+  <div class="blatt">
+    <h2>PUSH, POP, ENQUEUE, DEQUEUE</h2>
+    <p>Stapel und Schlange zeigen auf Wunsch auch, was gerade passiert.</p>
+    <figure><!--bild:dastrudraw-push.svg Auf einen Stapel mit A, B und C wird D gelegt--><figcaption>PUSH legt D oben auf den Stapel.</figcaption></figure>
+    <figure><!--bild:dastrudraw-dequeue.svg Aus einer Schlange wird das vorderste Element A entnommen--><figcaption>DEQUEUE nimmt das vorderste Element.</figcaption></figure>
+  </div>
+  <div class="blatt">
+    <h2>Selbst zeichnen und ändern</h2>
+    <figure><!--bild:dastrudraw-frei.svg Zwei Knoten, durch einen geknickten, nummerierten Pfeil verbunden, dazu ein Kreis mit durchgestrichenem Pfeil--><figcaption>Ganz ohne Vorlage gezeichnet.</figcaption></figure>
+    <ul>
+      <li><b>Pfeile haften an den Formen.</b> Verschiebst du ein Rechteck, kommen sie mit.</li>
+      <li><b>Pfeile knicken:</b> einfach an der Linie ziehen.</li>
+      <li><b>Rechteck im Rechteck:</b> Mit dem Werkzeug „Rechteck“ in ein vorhandenes klicken, weitere landen daneben.</li>
+      <li><b>Pfeil anklicken</b> und nummerieren oder rot durchstreichen.</li>
+      <li><b>Beschriften:</b> Form anklicken und lostippen.</li>
+      <li><b>Mehrere auswählen</b> mit gedrückter Umschalttaste, dann ausrichten oder verteilen.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="doppelseite">
+  <div class="blatt">
+    <h2>Speichern und weiterarbeiten</h2>
+    <p>Speichere als <b>SVG</b>, wenn du das Bild später ändern willst. Über <b>Öffnen</b> geht es dort weiter, wo du aufgehört hast. <b>PNG</b> ist ein gewöhnliches Bild für alle anderen Programme.</p>
+    <p class="merke"><b>Achtung:</b> Schließt du den Tab, ist eine nicht gespeicherte Zeichnung weg. So sieht am gemeinsamen PC niemand, was vorher gezeichnet wurde.</p>
+    <h2>Für Klassenarbeiten und Prüfungen</h2>
+    <p><a href="https://maphinf.de/dastrudraw/DaStruDraw-Klausur.html">DaStruDraw Klausur</a> hat keine Vorlagen und nennt keine Fachbegriffe. Schülerinnen und Schüler müssen also selbst wissen, wie die Struktur aussieht. Beide Fassungen öffnen die Zeichnungen der jeweils anderen.</p>
+  </div>
+  <div class="blatt">
+    <h2>Ohne Internet</h2>
+    <p>Klicke in der Fußzeile auf <b>Für offline herunterladen</b>. Du bekommst eine einzige Datei, die per Doppelklick im Browser startet, ganz ohne Installation.</p>
+    <h2>Auf dem iPad</h2>
+    <p>Öffne die Seite in Safari und wähle <b>Teilen</b>, dann <b>Zum Home-Bildschirm</b>. Danach startet DaStruDraw wie eine App.</p>
+    <h2>Datenschutz</h2>
+    <p>Deine Zeichnungen bleiben auf deinem Gerät. Es gibt keine Anmeldung.</p>
+    <p><a class="knopf" href="https://maphinf.de/dastrudraw/">Jetzt ausprobieren</a></p>
+  </div>
+</section>
+</main>
+<footer>
+  <p>© 2026 Patrick Hetzel</p>
+  <nav aria-label="Rechtliches"><a href="impressum.html">Impressum</a> <a href="datenschutz.html">Datenschutz</a></nav>
+</footer>
+<script src="zurueck.js"></script>
+</body>
+</html>

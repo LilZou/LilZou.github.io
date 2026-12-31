@@ -77,6 +77,69 @@ footer nav { display: flex; gap: 24px; }
 .seite p + p { margin-top: 10px; }
 mark { background: #ffe08a; color: inherit; padding: 0 4px; }
 
+/* Neuigkeiten: dezente Zeile über den Heften, Aufkleber bei der Anwendung */
+.neuzeile { margin-bottom: 16px; }
+.neuzeile a { font-weight: 700; margin-right: 8px; }
+.neuzeile a, .neuzeile span { background: #fff; }
+.neu { display: flex; align-items: baseline; gap: 10px; }
+.neu[hidden] { display: none; }
+.neu b { flex: none; padding: 1px 10px; background: #f6d36b; border-radius: 3px; font: 700 .95rem/1.5 Comfortaa, "Trebuchet MS", sans-serif; transform: rotate(-4deg); }
+.lehrkraefte .neu { margin-block: 6px 0; }
+.tag article { margin-top: 14px; padding-left: 16px; border-left: 6px solid var(--fach, var(--tinte)); }
+.seite .tag h2 { margin-top: 36px; }
+.tag .app { font-weight: 600; }
+.seite .tag p + p, .tag h3 + p { margin-top: 2px; }
+
+/* Anleitung: aufgeschlagenes Heft, der Umschlag in der Farbe des Fachs schaut ringsum heraus */
+.tisch { background: #e6edf4; }
+.anleitung { max-width: 1240px; padding-block: 28px 56px; }
+.doppelseite { position: relative; display: grid; grid-template-columns: 1fr 1fr; margin-top: 24px; border: 12px solid var(--fach); border-radius: 14px; background-color: #fff;
+  background-image: linear-gradient(var(--karo) 1px, transparent 1px), linear-gradient(90deg, var(--karo) 1px, transparent 1px); background-size: var(--kaestchen) var(--kaestchen); }
+.doppelseite::before { content: ""; position: absolute; inset: 0 calc(50% - 40px); pointer-events: none; /* Knick: beide Seiten wölben sich zur Mitte hinunter */
+  background: linear-gradient(90deg, transparent, rgb(34 48 74 / .05) 35%, rgb(34 48 74 / .16) 75%, rgb(34 48 74 / .42)) 0 0 / 50% 100% no-repeat, linear-gradient(270deg, transparent, rgb(34 48 74 / .03) 35%, rgb(34 48 74 / .1) 75%, rgb(34 48 74 / .3)) 100% 0 / 50% 100% no-repeat; }
+.doppelseite::after { content: ""; position: absolute; inset: 0 calc(50% - 8px); pointer-events: none; /* zwei Heftklammern, die Enden zur Mitte umgebogen */
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 72'%3E%3Cg fill='none' stroke-linecap='round'%3E%3Cpath d='M9.500 5V31M9.500 69V43' stroke='%2322304a' stroke-opacity='.35' stroke-width='5'/%3E%3Cpath d='M8 4V30M8 68V42' stroke='%236f7d8c' stroke-width='5'/%3E%3Cpath d='M8 4V30M8 68V42' stroke='%23c3ccd5' stroke-width='3'/%3E%3Cpath d='M7.300 5V29M7.300 67V43' stroke='%23fff' stroke-width='1'/%3E%3C/g%3E%3C/svg%3E") 0 22% / 16px 72px no-repeat, url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 72'%3E%3Cg fill='none' stroke-linecap='round'%3E%3Cpath d='M9.500 5V31M9.500 69V43' stroke='%2322304a' stroke-opacity='.35' stroke-width='5'/%3E%3Cpath d='M8 4V30M8 68V42' stroke='%236f7d8c' stroke-width='5'/%3E%3Cpath d='M8 4V30M8 68V42' stroke='%23c3ccd5' stroke-width='3'/%3E%3Cpath d='M7.300 5V29M7.300 67V43' stroke='%23fff' stroke-width='1'/%3E%3C/g%3E%3C/svg%3E") 0 78% / 16px 72px no-repeat, linear-gradient(rgb(34 48 74 / .55), rgb(34 48 74 / .55)) 50% 0 / 1.5px 100% no-repeat; }
+.blatt { min-width: 0; padding: 32px 52px 40px 36px; }
+.blatt + .blatt { padding-inline: 52px 36px; }
+.blatt h1 { font-size: 2.6rem; }
+.blatt h2 { font-size: 1.4rem; margin: 30px 0 8px; }
+.blatt h2:first-child { margin-top: 0; }
+.blatt .gross { font-size: 1.3rem; margin-block: 4px 14px; }
+.blatt p + p { margin-top: 12px; }
+.blatt ol, .blatt ul { margin: 0; padding-left: 1.3em; }
+.blatt li + li { margin-top: 8px; }
+.blatt figure { margin: 18px 0; padding: 14px; background: #fff; border: 1px solid #b9c8d6; }
+.blatt figure svg, .blatt figure img { display: block; max-width: 100%; height: auto; margin-inline: auto; }
+.blatt figcaption { margin-top: 10px; font-size: .95rem; }
+.blatt table { margin-top: 12px; border-spacing: 0; }
+.blatt td { padding: 3px 18px 3px 0; }
+kbd { padding: 1px 6px; background: #fff; border: 1px solid #8fa3b5; border-radius: 4px; font: 600 .95em Consolas, "DejaVu Sans Mono", monospace; white-space: nowrap; }
+.fest { white-space: nowrap; }
+.merke { padding: 12px 14px; background: #fdf1c9; }
+.knopf { display: inline-block; margin-top: 6px; padding: 10px 20px; background: var(--fach); color: #fff; border-radius: 8px; font-weight: 700; text-decoration: none; }
+.knopf:hover { background: var(--tinte); }
+@media (max-width: 860px) {
+  .anleitung { padding-inline: 10px; }
+  .doppelseite { grid-template-columns: minmax(0, 1fr); border-width: 7px; }
+  .doppelseite::before, .doppelseite::after { display: none; }
+  .blatt, .blatt + .blatt { padding: 24px 18px; }
+  .blatt figure { padding: 10px; }
+}
+@media print {
+  @page { size: A4; margin: 12mm; }
+  .tisch { background: none; font-size: 10.5pt; }
+  .tisch footer, .zurueck, .knopf { display: none; }
+  .anleitung { padding: 0; }
+  .doppelseite { display: block; border: 0; background: none; margin: 0; }
+  .doppelseite::before, .doppelseite::after { display: none; }
+  .blatt, .blatt + .blatt { padding: 0 0 6mm; }
+  .blatt, .blatt figure { break-inside: avoid; }
+  .blatt figure { margin: 3mm 0; padding: 3mm; }
+  .blatt figure img, .blatt figure svg { max-width: 62%; }
+  .blatt h2 { margin-top: 5mm; }
+  .blatt h2 { break-after: avoid; }
+}
+
 @media (max-width: 860px) {
   .hefte { grid-template-columns: 1fr; grid-auto-rows: 1fr; } /* untereinander, trotzdem alle gleich hoch */
   .heft { padding-bottom: 40px; }
@@ -138,6 +201,7 @@ mark { background: #ffe08a; color: inherit; padding: 0 4px; }
     </div>
   </section>
 
+  <p class="neuzeile"><a href="neu.html">Was ist neu?</a> <span>Zuletzt am 31. Dezember 2026</span></p>
   <section class="hefte" aria-label="Fächer">
     <article class="heft mathe">
       <div class="etikett">
@@ -161,7 +225,8 @@ mark { background: #ffe08a; color: inherit; padding: 0 4px; }
         <h3><a href="https://github.com/LilZou">Quellcode lesen</a></h3>
         <p>Die Programme sind Open Source. Wer wissen will, wie sie funktionieren, kann auf GitHub hineinschauen.</p>
         <h3><a href="https://maphinf.de/dastrudraw/">DaStruDraw</a></h3>
-        <p>Listen, Bäume, Graphen und mehr aus Vorlagen: Daten eingeben, fertiges Bild in Word einfügen.</p>
+        <p class="neu" data-ab="2026-12-31"><b>Neu</b> <a href="neu.html">Vorlagen für Listen, Bäume und Graphen</a></p>
+        <p>Listen, Bäume, Graphen und mehr aus Vorlagen: Daten eingeben, fertiges Bild in Word einfügen. <a href="anleitung-dastrudraw.html">Anleitung mit Beispielen</a></p>
         <p>Für Prüfungen gibt es <a href="https://maphinf.de/dastrudraw/DaStruDraw-Klausur.html">DaStruDraw Klausur</a> ohne Vorlagen, auch offline.</p>
       </div>
     </article>
@@ -170,6 +235,7 @@ mark { background: #ffe08a; color: inherit; padding: 0 4px; }
   <section class="lehrkraefte">
     <h2>Fürs Lehrerzimmer</h2>
     <p><a href="https://maphinf.de/sitzplaetze-losen/">Sitzplätze losen</a> verteilt eine Klasse neu, ohne dass jemand wieder neben derselben Person sitzt. Läuft im Browser, und die Namen bleiben auf dem eigenen Gerät.</p>
+    <p class="neu" data-ab="2026-12-31"><b>Neu</b> <a href="neu.html">Namen auf Plätze ziehen</a></p>
     <p><a href="https://maphinf.de/qr-code/">QR-Code erstellen</a> macht aus Links, WLAN-Zugängen, Überweisungen und Texten QR-Codes, die nie ablaufen. Auf Wunsch mit eigenem Bild in der Mitte.</p>
   </section>
 </main>
@@ -178,6 +244,8 @@ mark { background: #ffe08a; color: inherit; padding: 0 4px; }
   <nav aria-label="Rechtliches"><a href="impressum.html">Impressum</a> <a href="datenschutz.html">Datenschutz</a></nav>
 </footer>
 <script>
+/* Aufkleber „Neu“ verschwinden vier Wochen nach dem Datum von selbst. Dafür wird nichts gespeichert. */
+document.querySelectorAll('.neu').forEach(e => { e.hidden = Date.now() - new Date(e.dataset.ab) > 28 * 864e5; });
 const knopf = document.querySelector('.elefant');
 const start = document.querySelector('.start');
 const tipp = document.querySelector('.tipp');

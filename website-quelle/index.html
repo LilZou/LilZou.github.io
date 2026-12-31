@@ -55,6 +55,7 @@
     </div>
   </section>
 
+  <p class="neuzeile"><a href="neu.html">Was ist neu?</a> <span>Zuletzt am <!--neu-datum--></span></p>
   <section class="hefte" aria-label="Fächer">
     <article class="heft mathe">
       <div class="etikett">
@@ -78,7 +79,8 @@
         <h3><a href="https://github.com/LilZou">Quellcode lesen</a></h3>
         <p>Die Programme sind Open Source. Wer wissen will, wie sie funktionieren, kann auf GitHub hineinschauen.</p>
         <h3><a href="https://maphinf.de/dastrudraw/">DaStruDraw</a></h3>
-        <p>Listen, Bäume, Graphen und mehr aus Vorlagen: Daten eingeben, fertiges Bild in Word einfügen.</p>
+        <!--neu:dastrudraw-->
+        <p>Listen, Bäume, Graphen und mehr aus Vorlagen: Daten eingeben, fertiges Bild in Word einfügen. <a href="anleitung-dastrudraw.html">Anleitung mit Beispielen</a></p>
         <p>Für Prüfungen gibt es <a href="https://maphinf.de/dastrudraw/DaStruDraw-Klausur.html">DaStruDraw Klausur</a> ohne Vorlagen, auch offline.</p>
       </div>
     </article>
@@ -87,6 +89,7 @@
   <section class="lehrkraefte">
     <h2>Fürs Lehrerzimmer</h2>
     <p><a href="https://maphinf.de/sitzplaetze-losen/">Sitzplätze losen</a> verteilt eine Klasse neu, ohne dass jemand wieder neben derselben Person sitzt. Läuft im Browser, und die Namen bleiben auf dem eigenen Gerät.</p>
+    <!--neu:sitzplaetze-losen-->
     <p><a href="https://maphinf.de/qr-code/">QR-Code erstellen</a> macht aus Links, WLAN-Zugängen, Überweisungen und Texten QR-Codes, die nie ablaufen. Auf Wunsch mit eigenem Bild in der Mitte.</p>
   </section>
 </main>
@@ -95,6 +98,8 @@
   <nav aria-label="Rechtliches"><a href="impressum.html">Impressum</a> <a href="datenschutz.html">Datenschutz</a></nav>
 </footer>
 <script>
+/* Aufkleber „Neu“ verschwinden vier Wochen nach dem Datum von selbst. Dafür wird nichts gespeichert. */
+document.querySelectorAll('.neu').forEach(e => { e.hidden = Date.now() - new Date(e.dataset.ab) > 28 * 864e5; });
 const knopf = document.querySelector('.elefant');
 const start = document.querySelector('.start');
 const tipp = document.querySelector('.tipp');
