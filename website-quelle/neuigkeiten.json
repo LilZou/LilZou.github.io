@@ -1,4 +1,6 @@
 [
+  { "datum": "2027-01-01", "app": "funktionen-zeichnen", "name": "Funktionen zeichnen", "fach": "mathe", "link": "anleitung-funktionen-zeichnen.html",
+    "titel": "Version 0.3.0 mit heller und dunkler Oberfläche", "text": "Der Schalter mit Sonne und Mond sitzt oben rechts, wie in den Web-Apps. Ohne eigene Wahl gilt die Einstellung des Systems." },
   { "datum": "2026-12-31", "app": "maphinf", "name": "MaPhInf", "fach": "alle", "link": "index.html",
     "titel": "Anleitungen für alle Programme", "text": "Kurze Hefte mit Beispielen und Funktionen, die man nicht sofort sieht. Der Link steht auf der Startseite bei jedem Programm." },
   { "datum": "2026-12-31", "app": "dastrudraw", "name": "DaStruDraw", "fach": "informatik", "aufkleber": true, "link": "anleitung-dastrudraw.html",
