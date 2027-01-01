@@ -1,4 +1,6 @@
 [
+  { "datum": "2027-01-01", "app": "schuelerfotos", "name": "Schülerfotos", "fach": "alle", "aufkleber": true, "link": "anleitung-schuelerfotos.html",
+    "titel": "Klassenfotos drehen und benennen", "text": "Ein neues Programm fürs Lehrerzimmer: Aus iPad-Fotos werden gedrehte, zugeschnittene und richtig benannte Bilder, zum Beispiel für WebUntis." },
   { "datum": "2027-01-01", "app": "funktionen-zeichnen", "name": "Funktionen zeichnen", "fach": "mathe", "link": "anleitung-funktionen-zeichnen.html",
     "titel": "Version 0.3.0 mit heller und dunkler Oberfläche", "text": "Der Schalter mit Sonne und Mond sitzt oben rechts, wie in den Web-Apps. Ohne eigene Wahl gilt die Einstellung des Systems." },
   { "datum": "2026-12-31", "app": "maphinf", "name": "MaPhInf", "fach": "alle", "link": "index.html",

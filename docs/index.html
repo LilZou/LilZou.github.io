@@ -87,7 +87,7 @@ mark { background: #ffe08a; color: inherit; padding: 0 4px; }
 .etikett .app + .app { margin-top: 18px; padding-top: 16px; border-top: 2px dotted #a9bccd; }
 .app .neu, .etikett .app .neu { margin-top: 8px; }
 .app .links { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-top: 8px; font-weight: 600; }
-.karten { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.karten { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
 .karten .app { padding: 18px 22px 20px; background: #fff; border: 1px solid #b9c8d6; border-top: 8px solid var(--tinte); border-radius: 4px; }
 .karten .app p { margin-top: 4px; }
 .tag article { margin-top: 14px; padding-left: 16px; border-left: 6px solid var(--fach, var(--tinte)); }
@@ -266,6 +266,12 @@ kbd { padding: 1px 6px; background: #fff; border: 1px solid #8fa3b5; border-radi
           <p>Verteilt eine Klasse neu, ohne dass jemand wieder neben derselben Person sitzt. Läuft im Browser, und die Namen bleiben auf dem eigenen Gerät.</p>
           <p class="neu" data-ab="2026-12-31"><a href="neu.html" title="Was ist neu?">Neu</a> Namen auf Plätze ziehen</p>
           <p class="links"><a href="anleitung-sitzplaetze-losen.html">Anleitung</a></p>
+        </div>
+        <div class="app">
+          <h3><a href="https://github.com/LilZou/Schuelerfotos/releases/latest">Schülerfotos</a></h3>
+          <p>Dreht die Fotos ganzer Klassen, schneidet sie zu und benennt sie nach der Namensliste, zum Beispiel für WebUntis. Die Fotos bleiben auf dem eigenen Rechner. Für Windows, macOS und Linux.</p>
+          <p class="neu" data-ab="2027-01-01"><a href="neu.html" title="Was ist neu?">Neu</a> Klassenfotos drehen und benennen</p>
+          <p class="links"><a href="anleitung-schuelerfotos.html">Anleitung</a></p>
         </div>
         <div class="app">
           <h3><a href="https://maphinf.de/qr-code/">QR-Code erstellen</a></h3>

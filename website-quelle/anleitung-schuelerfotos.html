@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Schülerfotos: Anleitung mit Beispielen – MaPhInf</title>
+<meta name="description" content="So werden aus iPad-Fotos einer ganzen Klasse gedrehte, zugeschnittene und richtig benannte Bilder, zum Beispiel für WebUntis.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body class="tisch">
+<main class="anleitung lehrer">
+<a class="zurueck" href="index.html">Zurück zur Startseite</a>
+
+<section class="doppelseite">
+  <div class="blatt">
+    <h1>Schülerfotos</h1>
+    <p class="gross">Einmal knipsen, nichts umbenennen.</p>
+    <p>Du fotografierst die Klasse in der Reihenfolge der Namensliste. Das Programm dreht die Fotos, schneidet sie zu und gibt jedem Bild den richtigen Namen. So passen sie in WebUntis und in andere Systeme, die Bilder am Dateinamen zuordnen.</p>
+    <p class="merke"><b>Ganz wichtig:</b> Fehlt jemand, fotografierst du an dieser Stelle die <b>leere Wand</b>. Nur so passt das erste Foto zum ersten Namen, das zweite zum zweiten und so weiter.</p>
+    <p><a class="knopf" href="https://github.com/LilZou/Schuelerfotos/releases/latest">Programm herunterladen</a></p>
+    <h2>In sechs Schritten zu fertigen Bildern</h2>
+    <ol>
+    <li>Klasse nach der Liste fotografieren, für Abwesende die leere Wand.</li>
+    <li>Am Rechner für jede Klasse einen Ordner mit ihren Fotos und ihrer Liste anlegen.</li>
+    <li>Das Programm starten, dort oben links auf <b>Ordner öffnen</b> klicken und den Hauptordner auswählen, in dem alle Klassenordner liegen.</li>
+    <li>Links eine Klasse anklicken und prüfen, ob Fotos und Namen zusammenpassen.</li>
+    <li><b>Klasse verarbeiten</b> oder gleich <b>Alle bereiten Klassen verarbeiten</b>.</li>
+    <li>Die fertigen Bilder verwenden, einzeln oder gesammelt als ZIP-Datei.</li>
+    </ol>
+  </div>
+  <div class="blatt">
+    <figure><!--bild:schuelerfotos-fenster.webp Programmfenster: links die Klassen mit ihrem Stand, rechts die Fotos der Klasse 5a mit den zugeordneten Namen--><figcaption>Links siehst du, welche Klassen fertig sind und wo noch etwas zu prüfen ist.</figcaption></figure>
+    <p class="merke"><b>Alles erfunden:</b> Die Bilder in dieser Anleitung zeigen Testdaten. Die Gesichter sind gezeichnet, die Namen ausgedacht.</p>
+    <h2>Starten</h2>
+    <p><b>Windows:</b> <kbd>Schuelerfotos.exe</kbd> doppelklicken, ganz ohne Installation. Beim ersten Mal warnt Windows vor einer unbekannten App: <b>Weitere Informationen</b>, dann <b>Trotzdem ausführen</b>.</p>
+    <p>Auch für <b>macOS</b> (ab M1) und <b>Linux</b> gibt es eine Datei.</p>
+  </div>
+</section>
+
+<section class="doppelseite">
+  <div class="blatt">
+    <h2>Beim Fotografieren</h2>
+    <ul>
+    <li>Die Klasse stellt sich so auf, wie sie auf der Liste steht.</li>
+    <li>Fehlt jemand, fotografierst du die <b>leere Wand</b>, sobald diese Person an der Reihe wäre. Das Foto kannst du später ersetzen.</li>
+    <li>Ist ein Foto misslungen, machst du gleich noch eins. Das schlechte sortierst du später aus.</li>
+    </ul>
+    <p>Wie das iPad gehalten wird, ist egal. Auch der Abstand muss nicht immer gleich sein.</p>
+  </div>
+  <div class="blatt">
+    <h2>Die Ordner vorbereiten</h2>
+    <p>Jede Klasse bekommt einen Ordner mit ihren Fotos und ihrer Liste. Alle zusammen liegen in einem Hauptordner:</p>
+    <table>
+    <tr><td><kbd>Fotos 2026</kbd></td><td>Hauptordner, den wählst du im Programm aus</td></tr>
+    <tr><td><kbd>Fotos 2026 / 5a</kbd></td><td>Fotos und Liste der 5a</td></tr>
+    <tr><td><kbd>Fotos 2026 / 5b</kbd></td><td>Fotos und Liste der 5b</td></tr>
+    </table>
+    <p>Die Liste ist eine Datei mit der Endung <b>xlsx</b> oder <b>csv</b>, zum Beispiel aus der Schulkonsole oder aus ASV. Darin stehen Nachname und Vorname, am besten auch der Benutzername. Fehlt er, hilft die Einstellung <b>Namenslisten</b> auf der letzten Doppelseite.</p>
+    <p>Die Fotos dürfen so bleiben, wie sie vom iPad oder der Kamera kommen, auch als <b>HEIC-Dateien</b>.</p>
+  </div>
+</section>
+
+<section class="doppelseite">
+  <div class="blatt">
+    <h2>Foto und Name passen nicht?</h2>
+    <p>Zieh das Foto <b>auf</b> eine andere Person, dann tauschen die beiden. Ziehst du es <b>zwischen</b> zwei Fotos, rücken die übrigen weiter.</p>
+    <figure><!--bild:schuelerfotos-tauschen.webp Zwei Kacheln nebeneinander, die zweite ist als Ziel beim Ziehen blau hinterlegt--><figcaption>Blau ist das Ziel: Hier würden die beiden Fotos tauschen.</figcaption></figure>
+    <p>Du kannst auch im Feld unter dem Foto den richtigen Namen wählen. <b>Aussortieren</b> nimmt ein misslungenes Foto heraus, und die folgenden rücken auf.</p>
+  </div>
+  <div class="blatt">
+    <h2>Leere Wand, kein Problem</h2>
+    <figure class="schmal-bild"><!--bild:schuelerfotos-platzhalter.webp Kachel mit einem Foto der leeren Wand und dem Hinweis: kein Gesicht gefunden--><figcaption>Das Programm merkt, dass niemand zu sehen ist.</figcaption></figure>
+    <p>Mit dem Häkchen <b>ist ein Platzhalter</b> bekommt die Person vorerst ein neutrales Bild. Bei mehreren Wandfotos hakst du alle mit einem Klick ab.</p>
+    <p>Unter <b>Platzhalter</b> in der Leiste kannst du ein eigenes Bild dafür wählen.</p>
+  </div>
+</section>
+
+<section class="doppelseite">
+  <div class="blatt">
+    <h2>Alle Gesichter gleich groß</h2>
+    <p>Fotos, die quer oder auf dem Kopf stehen, dreht das Programm selbst. Wer weiter weg stand, wird passend herangeholt.</p>
+    <figure class="schmal-bild"><!--bild:schuelerfotos-ausschnitt.webp Fenster für den Bildausschnitt mit Zoomregler--><figcaption>Doppelklick auf ein Foto: Ausschnitt selbst wählen.</figcaption></figure>
+    <p>Möchtest du das nicht, nimm das Häkchen bei <b>Automatisch einpassen</b> weg.</p>
+  </div>
+  <div class="blatt">
+    <h2>Hinweise prüfen</h2>
+    <p>Ist etwas auffällig, erscheint ein gelber Hinweis. Schau kurz nach und klicke auf <b>Geprüft, passt so</b>. Erst dann lässt sich die Klasse verarbeiten.</p>
+    <h2>Nachzügler</h2>
+    <figure class="schmal-bild"><!--bild:schuelerfotos-nachzuegler.webp Kachel mit einem neuen Foto, für das noch kein Name gewählt ist--><figcaption>Neues Foto, noch ohne Namen.</figcaption></figure>
+    <p>Lege das neue Foto einfach in den Klassenordner und klicke auf <b>Neu einlesen</b>. Dann wählst du den Namen. Der Platzhalter wird ersetzt.</p>
+  </div>
+</section>
+
+<section class="doppelseite">
+  <div class="blatt">
+    <h2>Jemand wechselt die Klasse</h2>
+    <p>Klick das Foto an, dann erscheinen oben die passenden Knöpfe.</p>
+    <ul>
+      <li><b>Nur das Foto verschieben:</b> Die Listen stimmen schon, aber das Foto liegt noch bei der alten Klasse. Du wählst aus, wer darauf zu sehen ist.</li>
+      <li><b>Person mit Foto verschieben:</b> Auch die Namenslisten beider Klassen werden geändert.</li>
+    </ul>
+    <figure><!--bild:schuelerfotos-person.webp Tom Albrecht ist ausgewählt, darüber stehen die Knöpfe „Nur das Foto verschieben“, „Person mit Foto verschieben“ und „Person entfernen“--><figcaption>Ein Klick ins Freie hebt die Auswahl wieder auf.</figcaption></figure>
+    <p>Neue Gesichter kommen über <b>Person hinzufügen</b> auf die Liste. Die bisherige Liste bleibt als Kopie erhalten.</p>
+  </div>
+  <div class="blatt">
+    <h2>Neue Listen im neuen Schuljahr</h2>
+    <p>Tausche die Listen in den Ordnern aus. Das Programm zeigt dann, welche fertigen Bilder nicht mehr passen, und verschiebt sie auf Wunsch.</p>
+    <figure><!--bild:schuelerfotos-wechsel.webp Zwei fertige Bilder, die nicht mehr auf der Liste stehen; eines lässt sich nach 8b verschieben--><figcaption>Tim ist jetzt in der 8b, Ida steht auf keiner Liste mehr.</figcaption></figure>
+  </div>
+</section>
+
+<section class="doppelseite">
+  <div class="blatt">
+    <h2>Eure Listen sehen anders aus?</h2>
+    <figure><!--bild:schuelerfotos-listen.webp Einstellungen für die Benennung der Bilder und die Reihenfolge beim Fotografieren, mit Beispiel--><figcaption>Unten steht gleich ein Beispiel.</figcaption></figure>
+    <p>Unter <b>Namenslisten</b> legst du fest, wie die Bilder heißen: nach dem Benutzernamen, nach einer anderen Spalte oder aus Nach- und Vorname gebildet. Auch die Reihenfolge beim Fotografieren stellst du hier ein.</p>
+  </div>
+  <div class="blatt">
+    <h2>Die fertigen Bilder</h2>
+    <p>Nach dem Verarbeiten liegen sie als JPG im Ordner der Klasse, benannt wie in der Liste. Die Schaltfläche <b>Bilder sammeln (ZIP)</b> legt die Bilder aller Klassen zusätzlich in einen Ordner und in eine ZIP-Datei. Beides kannst du auch für andere Systeme verwenden.</p>
+    <p>In WebUntis gibt es den Fotoimport bei den Stammdaten der Schülerinnen und Schüler.</p>
+    <h2>Wo bleiben die Fotos?</h2>
+    <p>Nur auf deinem Rechner. Das Programm braucht kein Internet, und auch Gesichter sucht es nur vor Ort. Es erkennt, <b>dass</b> jemand zu sehen ist, aber nicht, <b>wer</b>.</p>
+    <p class="merke"><b>Aufräumen:</b> Die Originale liegen im Ordner <kbd>_Originale</kbd> jeder Klasse. Sind die fertigen Bilder angekommen, entfernst du sie mit <b>Originale löschen</b>. Bewahre den Hauptordner dort auf, wo Schülerdaten liegen dürfen.</p>
+    <p><a class="knopf" href="https://github.com/LilZou/Schuelerfotos/releases/latest">Programm herunterladen</a></p>
+  </div>
+</section>
+</main>
+<footer>
+  <p>© 2027 Patrick Hetzel</p>
+  <nav aria-label="Rechtliches"><a href="impressum.html">Impressum</a> <a href="datenschutz.html">Datenschutz</a></nav>
+</footer>
+<script src="zurueck.js"></script>
+</body>
+</html>
